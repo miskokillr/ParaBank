@@ -1,0 +1,22 @@
+{
+    "cucumberautocomplete.steps": [
+        "src/steps/**/*.ts"
+    ],
+    "cucumber.glue": [
+        "src/**/*.ts"
+    ],
+    "cucumberautocomplete.syncfeatures": "features/**/*.feature",
+    "cucumberautocomplete.strictGherkinCompletion": true,
+    "cucumberautocomplete.strictSync": true,
+    "typescript.tsdk": "./node_modules/typescript/lib",
+    "editor.formatOnSave": true,
+    "cucumberautocomplete.codesnippets": {
+        "generateStepDefinition": {
+            "ts": {
+                "given": "Given('{step}', async function() {\n  // code\n});",
+                "when": "When('{step}', async function() {\n  // code\n});",
+                "then": "Then('{step}', async function() {\n  // code\n});"
+            }
+        }
+    },
+}
